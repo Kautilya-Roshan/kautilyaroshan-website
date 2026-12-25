@@ -12,8 +12,7 @@
 (function () {
   'use strict';
 
-  var TEXT = 'Essential cookies help this website to improve user experience. ' +
-    'I also use cookies to count and record visits. Choose Accept only essential to turn those off.';
+  var TEXT = 'Essential cookies help this website to improve user experience.';
   var DAYS = 180; // how long the answer is remembered
 
   var root = document.documentElement;
@@ -60,7 +59,7 @@
     note.className = 'cookie-note';
     note.setAttribute('aria-label', 'Cookies');
     note.tabIndex = -1;
-    note.innerHTML = '<p>' + TEXT + ' <a class="inline" href="privacy.html">Privacy and cookies</a></p>' +
+    note.innerHTML = '<p>' + TEXT + ' <a class="inline" href="privacy.html">Privacy policy</a></p>' +
       '<div><button type="button" class="btn btn--outline" value="essential">Accept only essential</button>' +
       '<button type="button" class="btn btn--outline" value="all">Accept all</button></div>';
     note.addEventListener('click', function (e) { if (e.target.value) choose(e.target.value); });

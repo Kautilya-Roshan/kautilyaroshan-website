@@ -288,7 +288,7 @@ a { color: inherit; }
 .crumbs a { color: var(--sun); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
 .chips li { display: inline-flex; align-items: center; gap: 8px; background: var(--white); color: var(--ink); border-radius: 999px; padding: 6px 14px 6px 6px; font-weight: 600; font-size: .95rem; }
-.chips img { width: 28px; height: 28px; object-fit: contain; background: #fff; border-radius: 50%; padding: 3px; }
+.chips img { width: 28px; height: 28px; object-fit: contain; padding: 3px; }
 .chips .chip-word { padding: 8px 14px; background: var(--char); color: var(--white); }
 
 .hero-card { border-radius: 28px; padding: clamp(24px, 3vw, 36px); align-self: center; }
